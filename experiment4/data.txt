@@ -1,0 +1,3 @@
+Welcome! This is the initial content of data.txt
+hello
+world
