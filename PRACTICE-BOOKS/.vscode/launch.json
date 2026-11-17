@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "type": "node", "request": "launch", "name": "Run HTTP Server (3000)", "program": "${workspaceFolder}/httpServer.js" },
+    { "type": "node", "request": "launch", "name": "Run Express App (4000)", "program": "${workspaceFolder}/expressApp.js" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "practice-books",
+  "version": "1.0.0",
+  "scripts": {
+    "http": "node httpServer.js",
+    "express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

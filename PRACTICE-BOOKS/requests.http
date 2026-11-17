@@ -1,0 +1,32 @@
+### Install the "REST Client" extension in VS Code, then click "Send Request" above each request.
+### (You can also use Postman.)
+
+### ---------- PART A (port 3000) ----------
+POST http://localhost:3000/add-book
+Content-Type: application/json
+
+{ "id": 3, "title": "The Alchemist", "author": "Paulo Coelho", "price": 300 }
+
+### ---------- PART B (port 4000) ----------
+GET http://localhost:4000/books
+
+###
+GET http://localhost:4000/books/1
+
+###
+POST http://localhost:4000/books
+Content-Type: application/json
+
+{ "id": 4, "title": "Atomic Habits", "author": "James Clear", "price": 450 }
+
+###
+PUT http://localhost:4000/books/1
+Content-Type: application/json
+
+{ "price": 275 }
+
+###
+DELETE http://localhost:4000/books/1
+
+### Not found test (expect 404)
+GET http://localhost:4000/books/99
